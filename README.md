@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hey, I'm Anubhav! 👋
 
-<!--
-**thakuranubhavsingh7777-lgtm/thakuranubhavsingh7777-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Developer | Open-Source Enthusiast
 
-Here are some ideas to get you started:
+I'm exploring programming, building projects, and learning how technology works.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🌱 Learning programming and software development.
+- 💻 Exploring web development.
+- 🔍 Interested in open-source projects.
+- 🎯 Working towards becoming a better developer.
+
+## 🛠️ Technologies I'm Exploring
+- HTML
+- CSS
+- JavaScript
+- Python
+- Git & GitHub
+
+## 🎯 My Goals
+- Build useful projects.
+- Contribute to open-source software.
+- Collaborate with developers.
+- Keep learning and improving.
+
+## 📫 Connect With Me
+[GitHub](https://github.com/thakuranubhavsingh7777-lgtm)
+
+---
+*Learning, building, and improving every day.*
